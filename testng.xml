@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amazon Login Suite">
+    <listeners>
+        <listener class-name="com.automation.utils.ExtentListener" />
+    </listeners>
+    <test name="Amazon Login Tests">
+        <classes>
+            <class name="com.automation.tests.AmazonLoginTests"/>
+        </classes>
+    </test>
+</suite>
