@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Amazon Login Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.automation.utils.ExtentListener"/>
+  </listeners>
+  <test thread-count="5" name="Amazon Login Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.automation.tests.AmazonLoginTests">
+        <methods>
+          <include name="tc03_emptyEmail"/>
+          <include name="setUp"/>
+          <include name="tc10_createAccountNavigation"/>
+          <include name="tearDown"/>
+          <include name="tc04_unregisteredEmail"/>
+        </methods>
+      </class> <!-- com.automation.tests.AmazonLoginTests -->
+    </classes>
+  </test> <!-- Amazon Login Tests(failed) -->
+</suite> <!-- Failed suite [Amazon Login Suite] -->

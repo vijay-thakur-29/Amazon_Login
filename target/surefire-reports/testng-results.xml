@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-26T12:27:13 IST" name="Amazon Login Suite" finished-at="2026-12-26T12:32:05 IST" duration-ms="292292">
+    <groups>
+    </groups>
+    <test started-at="2026-12-26T12:27:13 IST" name="Amazon Login Tests" finished-at="2026-12-26T12:32:05 IST" duration-ms="292292">
+      <class name="com.automation.tests.AmazonLoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:27:13 IST" name="setUp" finished-at="2026-12-26T12:27:58 IST" duration-ms="45425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_verifyLoginPageLoads()[pri:1, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:27:58 IST" name="tc01_verifyLoginPageLoads" description="TC_01: Login page properly load ho" finished-at="2026-12-26T12:28:17 IST" duration-ms="18124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_verifyLoginPageLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:28:17 IST" name="tearDown" finished-at="2026-12-26T12:28:17 IST" duration-ms="597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:28:17 IST" name="setUp" finished-at="2026-12-26T12:28:19 IST" duration-ms="2139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_loginWithValidCredentials()[pri:2, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:28:19 IST" name="tc02_loginWithValidCredentials" description="TC_02: Valid email aur password se login" finished-at="2026-12-26T12:28:57 IST" duration-ms="37872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_loginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:28:57 IST" name="tearDown" finished-at="2026-12-26T12:28:58 IST" duration-ms="775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:28:58 IST" name="setUp" finished-at="2026-12-26T12:29:01 IST" duration-ms="2524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_emptyEmail()[pri:3, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:01 IST" name="tc03_emptyEmail" description="TC_03: Email/mobile khali chhodke Continue" finished-at="2026-12-26T12:29:12 IST" duration-ms="11054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_emptyEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:12 IST" name="tearDown" finished-at="2026-12-26T12:29:12 IST" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:12 IST" name="setUp" finished-at="2026-12-26T12:29:14 IST" duration-ms="1589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_unregisteredEmail()[pri:4, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:14 IST" name="tc04_unregisteredEmail" description="TC_04: Unregistered email se Continue" finished-at="2026-12-26T12:29:27 IST" duration-ms="13104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_unregisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:27 IST" name="tearDown" finished-at="2026-12-26T12:29:27 IST" duration-ms="478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:27 IST" name="setUp" finished-at="2026-12-26T12:29:30 IST" duration-ms="2352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_wrongPassword()[pri:5, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:29:30 IST" name="tc05_wrongPassword" description="TC_05: Valid email + galat password" finished-at="2026-12-26T12:30:02 IST" duration-ms="32087" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_wrongPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:02 IST" name="tearDown" finished-at="2026-12-26T12:30:04 IST" duration-ms="2111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:04 IST" name="setUp" finished-at="2026-12-26T12:30:06 IST" duration-ms="2102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_emptyPassword()[pri:6, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:06 IST" name="tc06_emptyPassword" description="TC_06: Valid email + khali password" finished-at="2026-12-26T12:30:23 IST" duration-ms="17110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_emptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:23 IST" name="tearDown" finished-at="2026-12-26T12:30:23 IST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:23 IST" name="setUp" finished-at="2026-12-26T12:30:25 IST" duration-ms="1684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_invalidEmailFormat()[pri:7, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:25 IST" name="tc07_invalidEmailFormat" description="TC_07: Invalid format ka email" finished-at="2026-12-26T12:30:34 IST" duration-ms="8866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_invalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:34 IST" name="tearDown" finished-at="2026-12-26T12:30:34 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:34 IST" name="setUp" finished-at="2026-12-26T12:30:36 IST" duration-ms="2127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc08_passwordFieldIsMasked()[pri:8, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:36 IST" name="tc08_passwordFieldIsMasked" description="TC_08: Password field masked ho" finished-at="2026-12-26T12:30:56 IST" duration-ms="19337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_passwordFieldIsMasked -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:56 IST" name="tearDown" finished-at="2026-12-26T12:30:56 IST" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:56 IST" name="setUp" finished-at="2026-12-26T12:30:59 IST" duration-ms="2734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc09_forgotPasswordLink()[pri:9, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:30:59 IST" name="tc09_forgotPasswordLink" description="TC_09: Forgot password link" finished-at="2026-12-26T12:31:14 IST" duration-ms="14848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc09_forgotPasswordLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:31:14 IST" name="tearDown" finished-at="2026-12-26T12:31:14 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:31:14 IST" name="setUp" finished-at="2026-12-26T12:31:16 IST" duration-ms="2056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc10_createAccountNavigation()[pri:10, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:31:16 IST" name="tc10_createAccountNavigation" description="TC_10: Create your Amazon account button" finished-at="2026-12-26T12:32:05 IST" duration-ms="48715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc10_createAccountNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AmazonLoginTests@bae7dc0]" started-at="2026-12-26T12:32:05 IST" name="tearDown" finished-at="2026-12-26T12:32:05 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.AmazonLoginTests -->
+    </test> <!-- Amazon Login Tests -->
+  </suite> <!-- Amazon Login Suite -->
+</testng-results>

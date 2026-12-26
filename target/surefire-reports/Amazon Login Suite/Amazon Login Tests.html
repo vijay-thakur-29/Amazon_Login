@@ -1,0 +1,130 @@
+<html>
+<head>
+<title>TestNG:  Amazon Login Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Amazon Login Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>10/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 26 12:27:13 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>292 seconds (292292 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc10_createAccountNavigation()'><b>tc10_createAccountNavigation</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_10: Create your Amazon account button</td>
+<td></td>
+<td>48</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc03_emptyEmail()'><b>tc03_emptyEmail</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_03: Email/mobile khali chhodke Continue</td>
+<td></td>
+<td>11</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc02_loginWithValidCredentials()'><b>tc02_loginWithValidCredentials</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_02: Valid email aur password se login</td>
+<td></td>
+<td>37</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc01_verifyLoginPageLoads()'><b>tc01_verifyLoginPageLoads</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_01: Login page properly load ho</td>
+<td></td>
+<td>18</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc08_passwordFieldIsMasked()'><b>tc08_passwordFieldIsMasked</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_08: Password field masked ho</td>
+<td></td>
+<td>19</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc06_emptyPassword()'><b>tc06_emptyPassword</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_06: Valid email + khali password</td>
+<td></td>
+<td>17</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc09_forgotPasswordLink()'><b>tc09_forgotPasswordLink</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_09: Forgot password link</td>
+<td></td>
+<td>14</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc05_wrongPassword()'><b>tc05_wrongPassword</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_05: Valid email + galat password</td>
+<td></td>
+<td>32</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc04_unregisteredEmail()'><b>tc04_unregisteredEmail</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_04: Unregistered email se Continue</td>
+<td></td>
+<td>13</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+<tr>
+<td title='com.automation.tests.AmazonLoginTests.tc07_invalidEmailFormat()'><b>tc07_invalidEmailFormat</b><br>Test class: com.automation.tests.AmazonLoginTests<br>Test method: TC_07: Invalid format ka email</td>
+<td></td>
+<td>8</td>
+<td>com.automation.tests.AmazonLoginTests@bae7dc0</td></tr>
+</table><p>
+</body>
+</html>
